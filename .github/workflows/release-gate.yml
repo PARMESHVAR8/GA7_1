@@ -13,8 +13,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: TDS identity: 23f2003272@ds.study.iitm.ac.in
-        run: echo "TDS identity: 23f2003272@ds.study.iitm.ac.in"
+      - name: "TDS identity: 23f2003272@ds.study.iitm.ac.in"
+        run: |
+          echo "TDS identity: 23f2003272@ds.study.iitm.ac.in"
 
       - name: Check out repository
         uses: actions/checkout@v4
